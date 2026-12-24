@@ -1,15 +1,29 @@
-# Convertisseur
+# Converter
 
-Une petite application Windows gratuite, faite par Kuki, pour convertir ses sons, vidéos et images. Tout se passe sur ton ordinateur : tes fichiers ne sont jamais envoyés sur Internet.
+A free Windows app that converts your audio, video and images. Everything happens on your PC: your files are never sent over the Internet.
 
-## Installer
+## Why I made it
 
-1. Télécharge [l'installateur](https://github.com/Kukinho77/convertisseur/releases/latest/download/Installer.Convertisseur.exe).
-2. Ouvre-le.
-3. Si Windows affiche un écran bleu, c'est parce que l'application n'a pas de signature payante. Continue seulement si tu l'as téléchargée ici.
+I'm Kuki. I was tired of going through websites every time I needed to convert something, so I made my own app. I'm not a coder: I made it with the help of AI (Perplexity).
 
-Il faut Windows 10 ou 11 (64 bits). Les mises à jour se font ensuite toutes seules.
+It's free, and it's a gift. Enjoy.
 
-## Logiciels libres utilisés
+## Install
 
-La liste, les licences et les liens vers les codes sources sont dans `LICENCES.txt`.
+1. Download [the installer](https://github.com/Kukinho77/convertisseur/releases/latest/download/Installer.Convertisseur.exe).
+2. Open it.
+3. If Windows shows a blue screen, that's because the app doesn't have a paid signature. Only continue if you downloaded it from this page.
+
+You need Windows 10 or 11 (64-bit). After that, updates install by themselves.
+
+## Support the project
+
+The app is free and will stay free. But I do pay for the AI credits (Perplexity) I use to build it. If you like the project and want to help, donations are welcome, never required. The donation link is coming soon.
+
+## Questions or bugs
+
+[Open an issue here](https://github.com/Kukinho77/convertisseur/issues).
+
+## Open-source software used
+
+The list, licences and links to the source code are in `LICENCES.txt`.
