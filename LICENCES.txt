@@ -1,13 +1,13 @@
-Convertisseur - logiciels libres utilises
+Converter - open-source software used
 
-FFmpeg 9.1 (ffmpeg.exe et ffprobe.exe), version "essentials" de gyan.dev, non modifiee.
-Licence : GNU General Public License version 3 - https://www.gnu.org/licenses/gpl-3.0.html
-Programme et code source : https://www.gyan.dev/ffmpeg/builds/ et https://ffmpeg.org/download.html
+FFmpeg 9.1 (ffmpeg.exe and ffprobe.exe), "essentials" build from gyan.dev, unmodified.
+Licence: GNU General Public License version 3 - https://www.gnu.org/licenses/gpl-3.0.html
+Program and source code: https://www.gyan.dev/ffmpeg/builds/ and https://ffmpeg.org/download.html
 
 Python - https://docs.python.org/3/license.html
 pywebview (BSD) - https://github.com/r0x0r/pywebview
 Pillow (MIT-CMU) - https://github.com/python-pillow/Pillow
-pillow-heif, avec libheif (LGPL), libde265 (LGPL) et x265 (GPL) - https://github.com/bigcat88/pillow_heif
+pillow-heif, with libheif (LGPL), libde265 (LGPL) and x265 (GPL) - https://github.com/bigcat88/pillow_heif
 pythonnet (MIT) - https://github.com/pythonnet/pythonnet
 
-Ces logiciels sont fournis sans aucune garantie.
+This software is provided without any warranty.
