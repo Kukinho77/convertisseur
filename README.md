@@ -26,3 +26,4 @@ The app is free and will stay free. But I do pay for the AI credits I use to bui
 
 ## Open-source software used
 
+The list, licences and links to the source code are in `LICENCES.txt`.
