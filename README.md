@@ -2,9 +2,16 @@
 
 A free Windows app that converts your audio, video and images. Everything happens on your PC: your files are never sent over the Internet.
 
+## Version 1.5
+
+- Paste a supported audio or video link to download it and convert it to MP3, including YouTube links.
+- YouTube support includes a JavaScript runtime; no separate runtime installation is needed.
+- Back up the app from Settings.
+- New name and logo: Converter YTB.
+
 ## Why I made it
 
-I'm Kuki. I was tired of going through websites every time I needed to convert something, so I made my own app. I'm not a coder: I made it with the help of AI.
+I'm Kuki. I was tired of going through websites every time I needed to convert something, so I made my own app. I'm not a coder: I made it with the help of AI (Perplexity).
 
 It's free, and it's a gift. Enjoy.
 
@@ -18,7 +25,7 @@ You need Windows 10 or 11 (64-bit). After that, updates install by themselves.
 
 ## Support the project
 
-The app is free and will stay free. But I do pay for the AI credits I use to build it. If you like the project and want to help, donations are welcome, never required. The donation link is coming soon.
+The app is free and will stay free. But I do pay for the AI credits (Perplexity) I use to build it. If you like the project and want to help, donations are welcome, never required. The donation link is coming soon.
 
 ## Questions or bugs
 
