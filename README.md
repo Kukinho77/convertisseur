@@ -2,11 +2,15 @@
 
 A free Windows app that converts your audio, video and images. Everything happens on your PC: your files are never sent over the Internet.
 
+## Version 1.5.1
+
+- The update-check button is visible in Settings again.
+- Removed the app backup button from Settings.
+
 ## Version 1.5
 
 - Paste a supported audio or video link to download it and convert it to MP3, including YouTube links.
 - YouTube support includes a JavaScript runtime; no separate runtime installation is needed.
-- Back up the app from Settings.
 - New name and logo: Converter YTB.
 
 ## Why I made it
