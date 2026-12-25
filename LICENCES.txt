@@ -9,5 +9,7 @@ pywebview (BSD) - https://github.com/r0x0r/pywebview
 Pillow (MIT-CMU) - https://github.com/python-pillow/Pillow
 pillow-heif, with libheif (LGPL), libde265 (LGPL) and x265 (GPL) - https://github.com/bigcat88/pillow_heif
 pythonnet (MIT) - https://github.com/pythonnet/pythonnet
+yt-dlp 2026.12.12 source is under the Unlicense. The official PyInstaller executable includes third-party GPLv3+ code; its complete notices are installed as yt-dlp_THIRD_PARTY_LICENSES.txt. See https://github.com/yt-dlp/yt-dlp/blob/2026.12.12/README.md#licensing and https://github.com/yt-dlp/yt-dlp/blob/2026.12.12/THIRD_PARTY_LICENSES.txt
+Deno 2.9.10 (deno.exe), MIT - https://github.com/denoland/deno/blob/v2.9.10/LICENSE.md. The complete MIT notice is installed as deno_LICENSE.md.
 
 This software is provided without any warranty.
