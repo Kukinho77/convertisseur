@@ -2,9 +2,11 @@
 
 A free Windows app that converts your audio, video and images. Everything happens on your PC: your files are never sent over the Internet.
 
-## Version 1.5.1
+## Version 1.5.2
 
-- The update-check button is visible in Settings again.
+- Fixed a blank page on startup.
+- Download YouTube links as MP3 or MP4 in the best available quality.
+- The update-check button is visible in Settings.
 - Removed the app backup button from Settings.
 
 ## Version 1.5
